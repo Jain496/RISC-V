@@ -1,6 +1,6 @@
 # Day 3: Digital Logic with TL-Verilog in Makerchip IDE
 
-Lab work and notes from Day 3 of the *RISC-V Based MYTH (Microprocessor for You in Thirty Hours) Workshop*, run by Steve Hoover (Redwood EDA) with VLSI System Design.
+Lab work from Day 3 of the *RISC-V Based MYTH (Microprocessor for You in Thirty Hours) Workshop*, run by Steve Hoover (Redwood EDA) with VLSI System Design.
 
 - Workshop repo: https://github.com/stevehoover/RISC-V_MYTH_Workshop
 - IDE: [makerchip.com](https://makerchip.com)
